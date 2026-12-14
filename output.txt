@@ -1,0 +1,18 @@
+Vowel Counts
+"Yoma is goated." = Vowels: 6
+"AEIOU aeiou" = Vowels: 10
+"Christmas break" = Vowels: 4
+"12345 !@#$%" = Vowels: 0
+"y" = Vowels: 0
+"I love Computer Science" = Vowels: 9
+
+Sorted by Vowel Count (Selection Sort):
+0 vowels = "12345 !@#$%"
+0 vowels = "y"
+4 vowels = "Christmas break"
+6 vowels = "Yoma is goated."
+9 vowels = "I love Computer Science"
+10 vowels = "AEIOU aeiou"
+
+Binary Search for 6 Vowels:
+Found at sorted index 3: "Yoma is goated."
